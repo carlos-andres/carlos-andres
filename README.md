@@ -56,7 +56,7 @@ More in [repositories →](https://github.com/carlos-andres?tab=repositories) �
 ![Streak](https://streak-stats.demolab.com?user=carlos-andres&theme=transparent&hide_border=true)
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#1](https://github.com/carlos-andres/list-transformation/issues/1#issuecomment-6803207545) in [carlos-andres/list-transformation](https://github.com/carlos-andres/list-transformation)
+1. 🗣 Commented on [#612](https://github.com/PHPantom-dev/phpantom_lsp/issues/612#issuecomment-7380643056) in [PHPantom-dev/phpantom_lsp](https://github.com/PHPantom-dev/phpantom_lsp)
 <!--END_SECTION:activity-->
 
 ## Connect
